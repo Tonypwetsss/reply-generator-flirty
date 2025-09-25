@@ -1,0 +1,29 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Admin — Daniel</title>
+<link rel="stylesheet" href="/admin/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header><h1>Admin Dashboard</h1><div class="controls"><label>Teaching Mode <input type="checkbox" id="teaching"></label><button id="refresh">Refresh</button></div></header>
+    <main>
+      <section class="left">
+        <h2>Scripts</h2>
+        <table id="scriptsTable"><thead><tr><th>Trigger</th><th>Reply</th><th>Actions</th></tr></thead><tbody></tbody></table>
+        <h3>Add / Edit</h3>
+        <input id="k" placeholder="trigger (key)" /><textarea id="v" placeholder="reply"></textarea><button id="saveScript">Save</button>
+      </section>
+      <section class="right">
+        <h2>Analytics</h2>
+        <canvas id="chart" width="400" height="300"></canvas>
+      </section>
+    </main>
+  </div>
+<script src="/admin/app.js"></script>
+</body>
+</html>

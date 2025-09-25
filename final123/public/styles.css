@@ -1,0 +1,25 @@
+
+*{box-sizing:border-box}body,html{height:100%;margin:0;font-family:Segoe UI,Arial,sans-serif;background:linear-gradient(135deg,#0f172a,#4c1d95);display:flex;justify-content:center;align-items:center}
+.app{width:420px;height:720px;background:#fff;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.6);display:flex;flex-direction:column;overflow:hidden}
+.header{display:flex;align-items:center;padding:12px;background:linear-gradient(90deg,#6d28d9,#ec4899);color:#fff}
+.avatar{font-size:28px;margin-right:12px}
+.info{line-height:1;flex:1}
+.name{font-weight:700}
+.status{font-weight:400;opacity:0.9;margin-left:8px;font-size:13px}
+.tag{font-size:12px;opacity:0.95;margin-top:4px}
+.controls{display:flex;gap:8px;align-items:center}
+.reset{background:rgba(255,255,255,0.12);color:#fff;border:none;padding:8px 10px;border-radius:8px;cursor:pointer}
+.admin-link{color:#fff;text-decoration:none;padding:6px 10px;background:rgba(255,255,255,0.12);border-radius:8px}
+.chat{flex:1;padding:16px;overflow-y:auto;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0));display:flex;flex-direction:column;gap:12px}
+.bubble{max-width:75%;padding:10px 14px;border-radius:18px;box-shadow:0 6px 12px rgba(2,6,23,0.2);line-height:1.3}
+.user{align-self:flex-end;background:linear-gradient(90deg,#4fc3f7,#0ea5e9);color:#012; border-bottom-right-radius:6px}
+.bot{align-self:flex-start;background:#f1f1f1;color:#111;border-bottom-left-radius:6px}
+.time{font-size:11px;opacity:0.6;margin-top:6px;text-align:right}
+.composer{display:flex;gap:8px;padding:12px;border-top:1px solid rgba(0,0,0,0.06);align-items:center;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+#input{flex:1;padding:12px;border-radius:999px;border:none;background:rgba(255,255,255,0.06);color:#fff;outline:none;font-size:15px}
+#send{padding:10px 14px;border-radius:999px;border:none;background:#10b981;color:#fff;font-weight:600;cursor:pointer}
+.typing{display:flex;gap:6px;align-items:center;margin-right:auto}
+.typing span{width:8px;height:8px;background:rgba(255,255,255,0.8);display:inline-block;border-radius:50%;animation:blink 1s infinite}
+.typing span:nth-child(2){animation-delay:.15s}
+_typing span:nth-child(3){animation-delay:.3s}
+@keyframes blink{0%{opacity:.2;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}100%{opacity:.2;transform:translateY(0)}}

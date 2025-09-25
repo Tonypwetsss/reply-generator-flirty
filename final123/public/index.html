@@ -1,0 +1,35 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Daniel — Reply Generator</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="avatar">😈</div>
+      <div class="info">
+        <div class="name">Daniel <span class="status">· Online</span></div>
+        <div class="tag">Let's keep it flirty inside my page…</div>
+      </div>
+      <div class="controls">
+        <button id="resetBtn" class="reset">Reset Chat</button>
+        <a href="/admin" class="admin-link">Admin</a>
+      </div>
+    </header>
+
+    <main id="chat" class="chat"></main>
+
+    <div class="composer">
+      <div id="typing" class="typing" style="display:none;"><span></span><span></span><span></span></div>
+      <input id="input" placeholder="Type a message..." autocomplete="off" />
+      <button id="send">Send</button>
+    </div>
+  </div>
+
+<script src="/app.js"></script>
+</body>
+</html>
